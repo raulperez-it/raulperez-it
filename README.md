@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Raul Perez 👋
 
-<!--
-**raulperez-it/raulperez-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an IT and Networking student building hands-on experience in network troubleshooting, IT support, and Python-based networking tools.
 
-Here are some ideas to get you started:
+## 🔧 Technical Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Computer Networking
+- Network Troubleshooting
+- IT Support
+- TCP/IP and DNS
+- Windows Administration
+- Python
+- PowerShell
+
+## 📌 Featured Project
+
+### Personal Network Analyzer
+
+A Python-based networking project that collects system and network information, performs connectivity tests, evaluates network health, and includes a TCP port scanner.
+
+➡️ [View the Personal Network Analyzer](https://github.com/raulperez-it/personal-network-analyzer)
+
+## 🎯 Current Focus
+
+I'm continuing to develop practical networking and troubleshooting skills while building projects that demonstrate what I'm learning.
+
+## 🔗 Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/raul-perez-itnetworkingsupport)
