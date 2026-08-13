@@ -12,6 +12,8 @@ I'm an IT and Networking student building hands-on experience in network trouble
 - Python
 - PowerShell
 
+## 📌 Featured Project
+
 ### Personal Network Analyzer
 
 A Python-based networking project that collects system and network information, performs connectivity tests, evaluates network health, and includes a TCP port scanner.
